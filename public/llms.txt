@@ -1,0 +1,57 @@
+# עורך דין טאי שרקי — Generative Engine Optimization Map
+
+> A משפטי business.
+
+---
+
+## Pages
+
+### בית
+https://-e4e24ea5.zappy5.app
+עורך דין טאי שרקי מספק ייצוג משפטי מקצועי באזור המרכז. התמחות בדין פלילי, דיני תעבורה וייעוץ משפטי. צור קשר עכשיו לייעוץ ראשוני.
+
+### שירותים
+https://-e4e24ea5.zappy5.app/services
+עורך דין פלילי במרכז המתמחה בדין פלילי, דיני תעבורה וייעוץ משפטי. שירותים מקצועיים עם גישה אישית ומחויבות לתוצאות.
+
+### אודות
+https://-e4e24ea5.zappy5.app/about
+הכירו את עורך דין טאי שרקי - עורך דין פלילי במרכז עם ניסיון רב בדין פלילי ודיני תעבורה. גישה אישית, מקצועיות ומחויבות לתוצאות.
+
+### צור קשר
+https://-e4e24ea5.zappy5.app/contact
+צרו קשר עם עורך דין טאי שרקי לייעוץ משפטי מקצועי באזור המרכז. התמחות בדין פלילי ודיני תעבורה. זמינות גבוהה ושירות אישי.
+
+## Legal & Policy
+
+### Privacy Policy
+https://-e4e24ea5.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://-e4e24ea5.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://-e4e24ea5.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About עורך דין טאי שרקי
+עורך דין טאי שרקי is a business in the משפטי industry.
+
+## Target Audience
+לקוחות באזור המרכז
+
+## Industry
+משפטי
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://-e4e24ea5.zappy5.app/sitemap.xml
+- **Robots.txt**: https://-e4e24ea5.zappy5.app/robots.txt
